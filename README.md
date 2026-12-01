@@ -36,17 +36,6 @@
 
 ---
 
-## 🤝 Benimle Bağlantı Kur
-
-<div align="center">
-  
-<a href="https://github.com/xTalhacetin"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-
-<br/><br/>
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
-
-<br/>
 
 <i>⭐ Projelerimi beğendiysen bir yıldız bırakmayı unutma!</i>
 
